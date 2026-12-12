@@ -1,0 +1,13 @@
+.venv/
+cache/
+data/
+storage/
+weights/
+checkpoints/
+models/*.pt
+results/*.npz
+__pycache__/
+*.pyc
+_to_delete/
+*.tar.gz
+.vscode/
